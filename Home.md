@@ -1,14 +1,5 @@
-# Wiki
+# Framework Wiki
 This is the wiki
-
----
-# Layouts:
-To get started you can either download the whole project from this repository.\
-Or you can use this CDN link:
-```HTML
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/quantik-git/framework/Framework1.css">
-```
-and download the **variables.js** file to access the variables.
 
 ---
 # Navbars:
