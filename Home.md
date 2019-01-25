@@ -2,7 +2,7 @@
 This is the wiki
 
 ---
-## Layouts:
+# Layouts:
 To get started you can either download the whole project from this repository.\
 Or you can use this CDN link:
 ```HTML
@@ -10,12 +10,11 @@ Or you can use this CDN link:
 ```
 and download the **variables.js** file to access the variables.
 
-
 ---
-## Navbars:
+# Navbars:
 We have three types of navbars, two top navbars and one side navbar all accessible and responsive.
 
-### Top-nav:
+## Top-nav:
 
 ```HTML
 <header class="head sticky-top">
@@ -33,19 +32,13 @@ We have three types of navbars, two top navbars and one side navbar all accessib
 ```
 
 ---
-### Top-nav-width:
+## Top-nav-width:
 
 ```HTML
 
 ```
 ---
-### Side-nav:
-
-```HTML
-
-```
----
-### Atom snippets code:
+## Side-nav:
 
 ```HTML
 
