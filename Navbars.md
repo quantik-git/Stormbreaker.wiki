@@ -1,7 +1,7 @@
 # Navbars:
-There are two navbars available, a top navbar and a side navbar.
+There are two navbars available, a horizontal navbar and a vertical navbar.
 
-## Top-nav:
+## horizontal-nav:
 
 ```HTML
 <header class="head sticky-top">
@@ -19,7 +19,7 @@ There are two navbars available, a top navbar and a side navbar.
 ```
 
 ---
-## Side-nav:
+## vertical-nav:
 
 ```HTML
 
