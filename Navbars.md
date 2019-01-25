@@ -1,5 +1,5 @@
 # Navbars:
-We have three types of navbars, two top navbars and one side navbar all accessible and responsive.
+There are two navbars available, a top navbar and a side navbar.
 
 ## Top-nav:
 
@@ -18,12 +18,6 @@ We have three types of navbars, two top navbars and one side navbar all accessib
 </header>
 ```
 
----
-## Top-nav-width:
-
-```HTML
-
-```
 ---
 ## Side-nav:
 
