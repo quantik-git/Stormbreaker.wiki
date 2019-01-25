@@ -1,4 +1,4 @@
-# Framework Wiki
+<h1 id="#title">Framework Wiki</h1>
 This is the wiki
 
 ---
