@@ -3,7 +3,7 @@ There are two basic types of layouts **basic** and **basic-sidebar** they are de
 ```HTML
 <body class="basic">
 ```
-
+and
 ```HTML
 <body class="basic-sidebar-left">
 ```
