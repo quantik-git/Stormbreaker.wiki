@@ -10,7 +10,7 @@ example:
 ![Basic](https://github.com/quantik-git/framework/blob/WIP/Template-basic.PNG)
 
 ---
-# Basic-sidebar
+# Basic-sidebar-left
 code:
 ```HTML
 <body class="basic-sidebar-left">
@@ -22,7 +22,7 @@ code:
 example:
 ![Sidebar-left](https://github.com/quantik-git/framework/blob/WIP/Sidebar-left.PNG)
 
-#Basic-sidebar-right
+# Basic-sidebar-right
 code:
 ```HTML
 <body class="basic-sidebar-right">
