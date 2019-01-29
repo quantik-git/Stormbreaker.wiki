@@ -1,17 +1,17 @@
 # Layouts:
 There are two basic types of layouts **basic** and **basic-sidebar** they are defined in the body as a class.
 
-# Basic
-code:
+## Basic
+**Code:**
 ```HTML
 <body class="basic">
 ```
-example:
+**Example:**
 ![Basic](https://github.com/quantik-git/framework/blob/WIP/Template-basic.PNG)
 
 ---
-# Basic-sidebar-left
-code:
+## Basic-sidebar-left
+**Code:**
 ```HTML
 <body class="basic-sidebar-left">
 ...
@@ -19,11 +19,11 @@ code:
   <h2>sidebar</h2>
 </aside>
 ```
-example:
+**Example:**
 ![Sidebar-left](https://github.com/quantik-git/framework/blob/WIP/Sidebar-left.PNG)
 
-# Basic-sidebar-right
-code:
+## Basic-sidebar-right
+**Code:**
 ```HTML
 <body class="basic-sidebar-right">
 ...
@@ -31,5 +31,5 @@ code:
   <h2>sidebar</h2>
 </aside>
 ```
-example:
+**Example:**
 ![Sidebar-right](https://github.com/quantik-git/framework/blob/WIP/Sidebar-right.PNG)
