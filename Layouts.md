@@ -3,7 +3,7 @@ There are two basic types of layouts **basic** and **basic-sidebar** they are de
 ```HTML
 <body class="basic">
 ```
-![Basic](https://drive.google.com/file/d/1TP89TvbLSPdSI1RYcs80ypNjbsnlfhyU/view)
+![Basic](https://github.com/quantik-git/framework/blob/WIP/Template-basic.PNG)
 and
 ```HTML
 <body class="basic-sidebar-left">
@@ -12,7 +12,7 @@ and
   <h2>sidebar</h2>
 </aside>
 ```
-![Sidebar-left](https://drive.google.com/open?id=1Wu2NSjSZoJ4In2bigPu3E5gwxbMrVC-T)
+![Sidebar-left](https://github.com/quantik-git/framework/blob/WIP/Sidebar-left.PNG)
 or
 ```HTML
 <body class="basic-sidebar-right">
@@ -21,4 +21,4 @@ or
   <h2>sidebar</h2>
 </aside>
 ```
-![Sidebar-right](https://drive.google.com/open?id=16hWHUdzLG97vAt9MX0EJ41A1-KEFnWDG)
+![Sidebar-right](https://github.com/quantik-git/framework/blob/WIP/Sidebar-right.PNG)
