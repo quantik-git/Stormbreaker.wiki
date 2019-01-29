@@ -3,7 +3,7 @@ There are two basic types of layouts **basic** and **basic-sidebar** they are de
 ```HTML
 <body class="basic">
 ```
-![Basic](https://drive.google.com/open?id=1TP89TvbLSPdSI1RYcs80ypNjbsnlfhyU)
+![Basic](https://drive.google.com/file/d/1TP89TvbLSPdSI1RYcs80ypNjbsnlfhyU/view)
 and
 ```HTML
 <body class="basic-sidebar-left">
