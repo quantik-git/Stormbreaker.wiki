@@ -3,6 +3,7 @@ There are two basic types of layouts **basic** and **basic-sidebar** they are de
 ```HTML
 <body class="basic">
 ```
+![Basic](https://drive.google.com/open?id=1TP89TvbLSPdSI1RYcs80ypNjbsnlfhyU)
 and
 ```HTML
 <body class="basic-sidebar-left">
@@ -11,6 +12,7 @@ and
   <h2>sidebar</h2>
 </aside>
 ```
+![Sidebar-left](https://drive.google.com/open?id=1Wu2NSjSZoJ4In2bigPu3E5gwxbMrVC-T)
 or
 ```HTML
 <body class="basic-sidebar-right">
@@ -19,3 +21,4 @@ or
   <h2>sidebar</h2>
 </aside>
 ```
+![Sidebar-right](https://drive.google.com/open?id=16hWHUdzLG97vAt9MX0EJ41A1-KEFnWDG)
