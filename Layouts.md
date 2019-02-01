@@ -7,7 +7,7 @@ There are two basic types of layouts **basic** and **basic-sidebar** they are de
 <body class="basic">
 ```
 **Example:**
-![Basic](https://github.com/quantik-git/framework/blob/WIP/Template-basic.PNG)
+![Basic](https://raw.githubusercontent.com/quantik-git/framework/WIP/imgs/Template-basic.PNG)
 
 ---
 ## Basic-sidebar-left
@@ -20,7 +20,7 @@ There are two basic types of layouts **basic** and **basic-sidebar** they are de
 </aside>
 ```
 **Example:**
-![Sidebar-left](https://github.com/quantik-git/framework/blob/WIP/Sidebar-left.PNG)
+![Sidebar-left](https://raw.githubusercontent.com/quantik-git/framework/WIP/imgs/Sidebar-left.png)
 
 ## Basic-sidebar-right
 **Code:**
@@ -32,4 +32,4 @@ There are two basic types of layouts **basic** and **basic-sidebar** they are de
 </aside>
 ```
 **Example:**
-![Sidebar-right](https://github.com/quantik-git/framework/blob/WIP/Sidebar-right.PNG)
+![Sidebar-right](https://raw.githubusercontent.com/quantik-git/framework/WIP/imgs/Sidebar-right.PNG)
