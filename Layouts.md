@@ -2,16 +2,24 @@
 There are two basic types of layouts **basic** and **basic-sidebar** they are defined in the body as a class.
 
 ## Basic
-**Code:**
+**Atom Prefix:**
+```
+basic
+```
+**HTML Code:**
 ```HTML
 <body class="basic">
 ```
 **Example:**
-![Basic](https://raw.githubusercontent.com/quantik-git/framework/WIP/imgs/Template-basic.png)
+![Basic Template](https://raw.githubusercontent.com/quantik-git/framework/WIP/imgs/Template-basic.png)
 
 ---
 ## Basic-sidebar-left
-**Code:**
+**Atom Prefix:**
+```
+sidebar-left
+```
+**HTML Code:**
 ```HTML
 <body class="basic-sidebar-left">
 ...
@@ -22,8 +30,13 @@ There are two basic types of layouts **basic** and **basic-sidebar** they are de
 **Example:**
 ![Sidebar-left](https://raw.githubusercontent.com/quantik-git/framework/WIP/imgs/Sidebar-left.png)
 
+---
 ## Basic-sidebar-right
-**Code:**
+**Atom Prefix:**
+```
+sidebar-right
+```
+**HTML Code:**
 ```HTML
 <body class="basic-sidebar-right">
 ...
