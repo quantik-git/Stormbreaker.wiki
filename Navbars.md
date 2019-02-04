@@ -1,8 +1,12 @@
 # Navbars:
 There are two navbars available, a horizontal navbar and a vertical navbar.
 
-## horizontal-nav:
-
+## Horizontal navbar:
+**Atom Prefix:**
+```
+horizontal-nav
+```
+**HTML Code:**
 ```HTML
 <header class="head sticky-top">
   <nav class="flexRow">
@@ -19,8 +23,12 @@ There are two navbars available, a horizontal navbar and a vertical navbar.
 ```
 
 ---
-## vertical-nav:
-
+## Vertical navbar:
+**Atom Prefix:**
+```
+horizontal-nav
+```
+**HTML Code:**
 ```HTML
 <aside class="sidebar-right">
   <nav class="flexCol vertical-nav">
