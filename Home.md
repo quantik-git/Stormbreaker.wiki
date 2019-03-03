@@ -6,7 +6,7 @@
 The wiki is strutured in the following way:
 * Quick Guide
 
-Here I explain the foundations of **Stormbreaker** and all the others things that were to small to deserve their own category.
+Here I explain the foundations of **Stormbreaker** and all the others things that were too small to deserve their own section.
 * Basic Layouts 
 
 In this section the available layouts are enumerated and implementation is discussed, the html code and the atom tag are provided alongside with an image demonstrating each layout.
