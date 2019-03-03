@@ -1,2 +1,18 @@
 # Framework Wiki
-This is the wiki
+-Inserir aqui gif que vai estar no read.me
+---
+
+## Welcome to the Stormbreaker wiki
+The wiki is strutured in the following way:
+* Quick Guide
+
+Here I explain the foundations of **Stormbreaker** and all the others things that were to small to deserve their own category.
+* Basic Layouts 
+
+In this section the available layouts are enumerated and implementation is discussed, the html code and the atom tag are provided alongside with an image demonstrating each layout.
+* Navbars
+
+Here you can see the available navbars and how they look in a mobile environment.
+* Cards and Media
+
+Cards and Media is where I show how to properly use the tools that were created to use with the `<iframe></iframe>` and `<img></img>` tags.
