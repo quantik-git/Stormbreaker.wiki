@@ -15,4 +15,4 @@ In this section the available layouts are enumerated and implementation is discu
 Here you can see the available navbars and how they look in a mobile environment.
 * Cards and Media
 
-Cards and Media is where I show how to properly use the tools that were created to use with the `<iframe></iframe>` and `<img></img>` tags.
+Cards and Media is where I show how to properly use the classes that were created to use with the `<iframe>` and `<img>` tags. It is also where the basic and reverse cards are exhibited.
