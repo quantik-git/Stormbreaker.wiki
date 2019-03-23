@@ -13,25 +13,24 @@ Stormbreaker-article
   <p class="flexCenter" id="text1"></p>
 </article>
 ```
-**Example:**
-![Basic Template](https://raw.githubusercontent.com/quantik-git/framework/WIP/imgs/Template-basic.png)
+**Example:** \
+![Basic Template](https://raw.githubusercontent.com/quantik-git/framework/WIP/imgs/Article.PNG)
 
 ---
-## Stormbreaker Img
+## Stormbreaker Image
 **Atom Prefix:**
 ```
 Stormbreaker-img
 ```
 **HTML Code:**
 ```HTML
-<body class="basic-sidebar-left">
-...
-<aside class="sidebar-left">
-  <h2>sidebar</h2>
-</aside>
+<figure>
+  <img src="" alt="Hot air balloons">
+  <figcaption class="flexCenter">Caption</figcaption>
+</figure>
 ```
-**Example:**
-![Sidebar-left](https://raw.githubusercontent.com/quantik-git/framework/WIP/imgs/Sidebar-left.png)
+**Example:** \
+![Sidebar-left](https://raw.githubusercontent.com/quantik-git/framework/WIP/imgs/Img.PNG)
 
 ---
 ## Stormbreaker Quote
@@ -41,31 +40,28 @@ Stormbreaker-quote
 ```
 **HTML Code:**
 ```HTML
-<body class="basic-sidebar-right">
-...
-<aside class="sidebar-right">
-  <h2>sidebar</h2>
-</aside>
+<blockquote class="flexCenter">
+  <q>He Thought It And He Said It</q>
+</blockquote>
 ```
-**Example:**
-![Sidebar-right](https://raw.githubusercontent.com/quantik-git/framework/WIP/imgs/Sidebar-right.png)
+**Example:** \
+![Sidebar-right](https://raw.githubusercontent.com/quantik-git/framework/WIP/imgs/Quote.PNG)
 
 ---
-## Stormbreaker fieldset
+## Stormbreaker Fieldset
 **Atom Prefix:**
 ```
 Stormbreaker-fieldset
 ```
 **HTML Code:**
 ```HTML
-<body class="basic-sidebar-right">
-...
-<aside class="sidebar-right">
-  <h2>sidebar</h2>
-</aside>
+<fieldset>
+  <legend>Name</legend>
+  <input type="text" name="" value="" placeholder="" aria-required="true" required>
+</fieldset>
 ```
-**Example:**
-![Sidebar-right](https://raw.githubusercontent.com/quantik-git/framework/WIP/imgs/Sidebar-right.png)
+**Example:** \
+![Sidebar-right](https://raw.githubusercontent.com/quantik-git/framework/WIP/imgs/Fieldset.PNG)
 
 ---
 ## Stormbreaker Input
@@ -75,14 +71,10 @@ Stormbreaker-input
 ```
 **HTML Code:**
 ```HTML
-<body class="basic-sidebar-right">
-...
-<aside class="sidebar-right">
-  <h2>sidebar</h2>
-</aside>
+<input type="text" name="" value="" placeholder="" aria-required="true" required>
 ```
-**Example:**
-![Sidebar-right](https://raw.githubusercontent.com/quantik-git/framework/WIP/imgs/Sidebar-right.png)
+**Example:** \
+![Sidebar-right](https://raw.githubusercontent.com/quantik-git/framework/WIP/imgs/Input.PNG)
 
 ---
 ## Stormbreaker Form
@@ -92,11 +84,14 @@ Stormbreaker-form
 ```
 **HTML Code:**
 ```HTML
-<body class="basic-sidebar-right">
-...
-<aside class="sidebar-right">
-  <h2>sidebar</h2>
-</aside>
+<article class="" aria-labelledby="hdr1">
+  <header class="" aria-labelledby="hdr1">
+    <h4 id="hdr1">Form</h4>
+  </header>
+  <form class="" action="index.html" method="post" title="Form">
+    
+  </form>
+</article>
 ```
-**Example:**
-![Sidebar-right](https://raw.githubusercontent.com/quantik-git/framework/WIP/imgs/Sidebar-right.png)
+**Example:** \
+![Sidebar-right](https://raw.githubusercontent.com/quantik-git/framework/WIP/imgs/Forms.PNG)
