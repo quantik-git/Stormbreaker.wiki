@@ -1,7 +1,9 @@
 # Stormbreaker Essentials:
-There are two basic types of layouts **basic** and **basic-sidebar** they are defined in the body as a class.
+Stormbreaker Essentials are a bundle of essential components such as images, articles, quotes, etc.. \
+These will be the most used components and their prefixes all start with `stormbreaker`.
 
 ## Stormbreaker Article
+Generates a `article` with a `title` and a `p` tag. \
 **Atom Prefix:**
 ```
 Stormbreaker-article
@@ -18,6 +20,7 @@ Stormbreaker-article
 
 ---
 ## Stormbreaker Image
+Generates a `figure` with `img` and `figcaption`. \
 **Atom Prefix:**
 ```
 Stormbreaker-img
@@ -34,6 +37,7 @@ Stormbreaker-img
 
 ---
 ## Stormbreaker Quote
+Generates a `blockquote` with a `q` tag inside. \
 **Atom Prefix:**
 ```
 Stormbreaker-quote
@@ -49,6 +53,7 @@ Stormbreaker-quote
 
 ---
 ## Stormbreaker Fieldset
+Generates a `fieldset` with a `legend` and a `input` tag. \
 **Atom Prefix:**
 ```
 Stormbreaker-fieldset
@@ -65,6 +70,7 @@ Stormbreaker-fieldset
 
 ---
 ## Stormbreaker Input
+Generates a `input` tag with the `aria-required` attribute. \
 **Atom Prefix:**
 ```
 Stormbreaker-input
@@ -78,6 +84,7 @@ Stormbreaker-input
 
 ---
 ## Stormbreaker Form
+Generates a `article` with a `title` and a `form` tag. \
 **Atom Prefix:**
 ```
 Stormbreaker-form
