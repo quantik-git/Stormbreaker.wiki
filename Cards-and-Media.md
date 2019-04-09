@@ -1,7 +1,20 @@
-# Cards and Media:
-There are two basic types of layouts **basic** and **basic-sidebar** they are defined in the body as a class.
+# Cards and Media :
+In this page the functioning of `card` and the `img` tag are explained.
 
-## Cards:
+## Img's :
+The img tags are in and of themselves responsive. They assume the width of the parent element and automatically ajust the height. \
+**CSS Code:**
+```CSS
+img {
+  width: 100%;
+  height: auto;
+}
+```
+---
+
+## Card's :
+A card is a image with a legend and a border around it. To round the border use the `rounded-corners` class.
+
 ### Card
 **Atom Prefix:**
 ```
@@ -42,9 +55,3 @@ card-reverse
 ```
 **Example:** \
 ![Sidebar-left](https://raw.githubusercontent.com/quantik-git/framework/WIP/imgs/Card-reverse.PNG)
-
----
-## Img's:
-falar das imgs responsivas 
-falar dos iframes - classes
-falar dos cards
