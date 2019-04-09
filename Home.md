@@ -18,4 +18,6 @@ The wiki is strutured in the following way:
   Here you can see the available navbars and how they look in a mobile environment.
 
 * **Cards and Media**<br>
-  Cards and Media is where I show how to properly use the classes that were created to use with the `<iframe>` and `<img>` tags. It is also where the basic and reverse cards are exhibited.
+  Cards and Media is where I show what styles the `img` tags have and how it affects them. It is also where I describe the use of `card's`.
+* **Stormbreaker Essentials**<br>
+  This section enumerates the fundamental components of a webpage and how the Framework uses them.
