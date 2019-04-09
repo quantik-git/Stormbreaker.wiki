@@ -46,5 +46,8 @@ vertical-nav
   </nav>
 </aside>
 ```
+
 **Large Screen Example:** \
-![Basic Template](https://raw.githubusercontent.com/quantik-git/framework/WIP/imgs/Vertical-nav.PNG)
+![Basic Template](https://raw.githubusercontent.com/quantik-git/framework/WIP/imgs/Vertical-nav.PNG) \
+**Mobile Example:** \
+![Basic Template](https://raw.githubusercontent.com/quantik-git/framework/WIP/imgs/Vertical-nav-mobile.PNG)
